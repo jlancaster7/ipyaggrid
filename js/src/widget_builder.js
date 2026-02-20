@@ -177,7 +177,7 @@ const buildAgGrid = (view, gridData, gridOptions_str, div, sheet, dropdownMulti 
             });
         }
         if ('rowSelection' in gridOptions) {
-            gridOptions.api.addEventListener('rowSelected', () => {
+            gridOptions.api.addEventListener('selectionChanged', () => {
                 exportFunc.exportRows(gridOptions, view);
             });
         }
